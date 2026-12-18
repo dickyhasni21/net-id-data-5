@@ -1,0 +1,37 @@
+{
+  "title": "Agak Laen",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Agak Laen.mp4",
+  "segmentTime": 5,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Agak Laen.Indonesian.srt",
+      "cues": 2383,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Agak Laen.Indonesian [Original] (forced).srt",
+      "cues": 31,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Agak Laen.English.srt",
+      "cues": 1855,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T06:24:02Z"
+}
